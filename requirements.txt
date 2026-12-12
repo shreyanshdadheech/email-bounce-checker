@@ -1,0 +1,10 @@
+# Email Bounce Checker Requirements
+
+# Required for DNS validation and MX record checking
+dnspython>=2.2.0
+
+# Optional dependencies for enhanced functionality:
+# pandas>=1.3.0          # For advanced CSV processing
+# tqdm>=4.62.0          # For better progress bars
+# click>=8.0.0          # For better CLI interface
+# colorama>=0.4.4       # For colored terminal output

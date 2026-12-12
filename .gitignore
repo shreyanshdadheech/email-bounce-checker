@@ -1,0 +1,6 @@
+config.json
+*.log
+# your own data / results (never commit real email lists)
+*.csv
+!sample.csv
+__pycache__/

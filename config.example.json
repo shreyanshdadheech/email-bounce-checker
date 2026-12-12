@@ -1,0 +1,17 @@
+{
+  "email_accounts": [
+    {
+      "email": "you@gmail.com",
+      "app_password": "your-16-char-gmail-app-password",
+      "provider": "gmail",
+      "daily_limit": 450
+    }
+  ],
+  "settings": {
+    "max_concurrent_emails": 10,
+    "retry_attempts": 3,
+    "timeout_seconds": 30,
+    "bounce_check_email_subject": "hi",
+    "bounce_check_email_body": " "
+  }
+}
